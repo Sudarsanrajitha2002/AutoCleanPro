@@ -1,5 +1,20 @@
-__pycache__/ 
-*.pyc 
-node_modules/ 
-.env 
-venv/ 
+# Python
+__pycache__/
+*.py[cod]
+venv/
+*.h5
+*.pkl
+*.pt
+
+# Node
+node_modules/
+dist/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploads (runtime)
+backend/uploads/*
+!backend/uploads/.gitkeep
